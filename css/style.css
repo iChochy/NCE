@@ -889,7 +889,7 @@ body.dark-theme .play-btn:disabled {
   display: none;
 }
 
-.loop-toggle-btn:not(.click):not(.one):not(.follow):not(.list):not(.book) .loop-icon-off {
+.loop-toggle-btn:not(.click):not(.one):not(.follow):not(.list):not(.book) .loop-icon-default {
   display: inline-block;
 }
 

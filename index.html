@@ -134,17 +134,12 @@
               中
             </button>
             <button id="loopToggleBtn" class="loop-toggle-btn" type="button" title="播放模式" aria-label="播放模式" aria-haspopup="menu" aria-expanded="false" aria-controls="loopMenu">
-              <!-- 1. 关闭循环：循环箭头 + 斜线禁用符号 -->
-              <svg class="loop-icon-off" width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                <path d="M4.5 8A5.5 5.5 0 0 1 13 4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
-                <path d="M11 2.5l2.5 2.5-2.5 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M15.5 12A5.5 5.5 0 0 1 7 15.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
-                <path d="M9 17.5L6.5 15l2.5-2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-                <!-- 斜线禁用 -->
-                <line x1="4" y1="4" x2="16" y2="16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              <!-- 1. 默认模式：播放三角 -->
+              <svg class="loop-icon-default" width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M7.2 4.4 15.2 10l-8 5.6z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
               </svg>
 
-              <!-- 2. 单句点读：手指指针 + 播放三角 -->
+              <!-- 2. 点读模式：手指指针 + 播放三角 -->
               <svg class="loop-icon-click" width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
                 <!-- 手指轮廓 -->
                 <path d="M8 10V5.5a1.5 1.5 0 0 1 3 0V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -263,7 +258,7 @@
       <span class="support-badge" aria-hidden="true">☕</span>
       <div class="support-head-text">
         <h2 id="supportModalTitle">支持与打赏</h2>
-        <p class="support-subtitle">打赏完全自愿！</p>
+        <p class="support-subtitle">感谢您的支持与认可！</p>
       </div>
       <button id="supportCloseBtn" class="support-close-btn" type="button" aria-label="关闭弹窗">×</button>
     </div>
@@ -279,11 +274,11 @@
     </div>
 
     <div class="support-actions">
-      <a class="support-action ghost" target="_blank" rel="noopener noreferrer"
+      <a class="support-action ghost" target="_blank"
          href="https://github.com/iChochy/NCE"><span aria-hidden="true">⭐</span>点个 Star</a>
-      <a class="support-action primary" target="_blank" rel="noopener noreferrer"
-         href="https://www.ichochy.com/sponsor.html"><span aria-hidden="true">☕</span>前往赞助主页</a>
-      <p class="support-fineprint">感谢您的认可与善意，祝您一切顺利！</p>
+      <a class="support-action primary" target="_blank"
+         href="https://www.ichochy.com/sponsor.html"><span aria-hidden="true">☕</span>赞助主页</a>
+      <p class="support-fineprint">再次感谢您的善意，祝您一切顺顺利利！</p>
     </div>
   </div>
 </div>

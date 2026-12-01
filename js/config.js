@@ -16,7 +16,7 @@ export const CONFIG = {
 
   AVAILABLE_SPEEDS: [0.5, 0.8, 1.0, 1.2, 1.5, 1.8, 2.0],
   TRANSLATION_MODES: ['show', 'english', 'chinese', 'blur'],
-  LOOP_MODES: ['off', 'click', 'follow', 'one', 'list', 'book'],
+  LOOP_MODES: ['default', 'click', 'follow', 'one', 'list', 'book'],
 
   PLAYER: {
     MAX_AUDIO_CACHE: 1,
@@ -49,7 +49,7 @@ export function createInitialState() {
     currentLyrics: [],
     currentLyricIndex: -1,
     currentUnitIndex: -1,
-    loopMode: 'off',
+    loopMode: 'default',
     playbackRate: 1.0,
     translationMode: 'show',
     sentenceLoopIndex: -1,

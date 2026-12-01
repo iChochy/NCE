@@ -24,8 +24,8 @@ import { UnitView } from './ui/UnitView.js';
 import { Toast } from './ui/Toast.js';
 
 const LOOP_MODE_LABELS = {
-  off: '关闭循环',
-  click: '单句点读',
+  default: '默认模式',
+  click: '点读模式',
   follow: '跟读模式',
   one: '单句循环',
   list: '本课循环',
@@ -322,8 +322,6 @@ export class ReadingSystem {
     const storedLoop = getStorage(this.config.STORAGE_KEYS.LOOP_MODE);
     if (this.config.LOOP_MODES.includes(storedLoop)) {
       this.state.loopMode = storedLoop;
-    } else if (getStorage('loopPlaybackEnabled') === 'true') {
-      this.state.loopMode = 'list';
     }
 
     const storedSpeed = parseFloat(getStorage(this.config.STORAGE_KEYS.PLAYBACK_RATE));
@@ -554,7 +552,7 @@ export class ReadingSystem {
     if ((mode === 'one' || mode === 'click') && this.state.currentLyricIndex >= 0) {
       this.state.sentenceLoopIndex = this.state.currentLyricIndex;
     }
-    if (mode === 'follow' || mode === 'list' || mode === 'off' || mode === 'book') {
+    if (mode === 'follow' || mode === 'list' || mode === 'default' || mode === 'book') {
       this.state.sentenceLoopIndex = -1;
     }
 
@@ -586,7 +584,7 @@ export class ReadingSystem {
 
     this.loopMenu.setActive(mode);
 
-    const label = `播放模式：${LOOP_MODE_LABELS[mode] || '关闭循环'}`;
+    const label = `播放模式：${LOOP_MODE_LABELS[mode] || '默认模式'}`;
     this.loopToggleBtn.title = label;
     this.loopToggleBtn.setAttribute('aria-label', label);
   }
