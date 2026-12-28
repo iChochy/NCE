@@ -29,7 +29,7 @@ function boot() {
 
     return { readingSystem, themeManager, supportModal };
   } catch (error) {
-    console.error('Failed to initialize iReader:', error);
+    console.error('Failed to initialize Tap:', error);
     document.body.replaceChildren();
     const box = document.createElement('div');
     box.style.cssText = 'padding:20px;color:#b91c1c;font-family:sans-serif';

@@ -24,9 +24,9 @@
 
 ### 📸 截图
 
-![pc.jpg](screenshot/pc.png)
+![pc](screenshot/pc.webp)
 
-![mobile.jpg](screenshot/mobile.png)
+![mobile](screenshot/mobile.webp)
 
 ### 📚 四册学习指南
 
